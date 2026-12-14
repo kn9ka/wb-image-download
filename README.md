@@ -21,6 +21,8 @@ Knip проверяет неиспользуемые файлы, экспорт�
 
 ## Cloudflare Workers
 
+Основной адрес приложения: [evirma.knyaka.dev](https://evirma.knyaka.dev).
+
 `npm run dev` запускает Vite и локальный Workers runtime. И локально, и после
 деплоя приложение обслуживает один Worker: статика — через Workers Static
 Assets, `/api/*` — через серверный обработчик.
