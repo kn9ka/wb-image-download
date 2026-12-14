@@ -1,6 +1,6 @@
 import z from "zod";
 
-import { requiredString } from "@/shared/lib/validation";
+import { requiredString } from "@/shared/lib";
 
 import { FormFieldKey } from "../model/Form";
 

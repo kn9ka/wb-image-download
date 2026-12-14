@@ -1,5 +1,21 @@
 # wb-image-download
 
+## Разработка и проверки
+
+```bash
+npm install
+npm run dev
+```
+
+```bash
+npm run format
+npm run lint
+npm run typecheck
+npm run knip
+```
+
+Knip проверяет неиспользуемые файлы, экспорты и зависимости.
+
 ## Подход к получению медиа
 
 Приложение получает количество фотографий из данных карточки, а актуальные

@@ -1,4 +1,4 @@
-export type WildberriesCdnHost = {
+type WildberriesCdnHost = {
   host: string;
   vol_range_from: number;
   vol_range_to: number;
@@ -7,19 +7,19 @@ export type WildberriesCdnHost = {
 type ImageSize = "tm" | "c246x328" | "c516x688" | "big" | "hq";
 type VideoQuality = "720p" | "1080p" | "1440p";
 
-export type GetWildberriesPhotoUrl = {
+type GetWildberriesPhotoUrl = {
   articleId: number;
   hosts: WildberriesCdnHost[];
   index?: number;
   size: ImageSize;
 };
 
-export type GetWildberriesCardInfoUrl = {
+type GetWildberriesCardInfoUrl = {
   articleId: number;
   hosts: WildberriesCdnHost[];
 };
 
-export type GetWildberriesVideoUrl = {
+type GetWildberriesVideoUrl = {
   articleId: number;
   hosts: WildberriesCdnHost[];
   name: string;
