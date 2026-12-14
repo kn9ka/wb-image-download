@@ -1,5 +1,5 @@
 {
   "$schema": "./node_modules/knip/schema.json",
-  "entry": ["src/app/main.tsx"],
+  "entry": ["src/app/main.tsx", "src/app/worker.ts", "cloudflare.config.ts"],
   "project": ["src/**/*.{ts,tsx}"]
 }

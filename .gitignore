@@ -144,3 +144,8 @@ vite.config.ts.timestamp-*
 
 # playwright MCP
 .playwright-mcp
+
+# Cloudflare generated builds, runtime types, and local secrets
+.cloudflare/
+.wrangler/
+.dev.vars*
